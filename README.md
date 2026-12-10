@@ -15,6 +15,10 @@ python aura_calculations.py
 
 No dependencies beyond Python 3.
 
+## Archive
+
+Zenodo DOI: [10.5281/zenodo.25043497](https://doi.org/10.5281/zenodo.25043497)
+
 ## Licence
 
 MIT. Please cite the letter and the original trial.
